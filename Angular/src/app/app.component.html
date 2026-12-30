@@ -5,16 +5,16 @@
     title="Top-5 Countries by Number of Billionaires"
     (onPointClick)="onPointClick($event)"
   >
-    <dxi-series argumentField="country" valueField="amount">
-      <dxo-label
+    <dxi-pie-chart-series argumentField="country" valueField="amount">
+      <dxo-pie-chart-label
         [visible]="true"
         position="columns"
         [customizeText]="customizeText"
       >
-        <dxo-connector [visible]="true"></dxo-connector>
-      </dxo-label>
-    </dxi-series>
-    <dxo-tooltip [enabled]="true" [contentTemplate]="contentTemplate">
-    </dxo-tooltip>
+        <dxo-pie-chart-connector [visible]="true"></dxo-pie-chart-connector>
+      </dxo-pie-chart-label>
+    </dxi-pie-chart-series>
+    <dxo-pie-chart-tooltip [enabled]="true" [contentTemplate]="contentTemplate">
+    </dxo-pie-chart-tooltip>
   </dx-pie-chart>
 </div>
