@@ -1,6 +1,7 @@
 import { TestBed } from '@angular/core/testing';
 import { AppComponent } from './app.component';
 
+// jsdom has no canvas, and the chart's export format check fails without toDataURL
 HTMLCanvasElement.prototype.toDataURL = () => 'data:,';
 
 describe('AppComponent', () => {
